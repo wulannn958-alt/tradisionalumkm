@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Kami - Bakpia Djogja Asli</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        :root {
+            --primary: #8B4513;
+            --secondary: #F4A460;
+            --dark: #333;
+        }
+        body {
+            background-color: #fdfbf7;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary);
+            text-decoration: none;
+        }
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--dark);
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-menu a:hover, .nav-menu a.active {
+            color: var(--primary);
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .section-title {
+            font-size: 32px;
+            color: var(--primary);
+            margin-bottom: 30px;
+        }
+        .contact-card {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+        .contact-info {
+            margin: 20px 0;
+            font-size: 18px;
+        }
+        .btn-wa {
+            background-color: #25D366;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            display: inline-block;
+            transition: background 0.3s;
+        }
+        .btn-wa:hover {
+            background-color: #128C7E;
+        }
+        footer {
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        @media (max-width: 768px) {
+            .nav-container { flex-direction: column; gap: 15px; }
+            .nav-menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+            .nav-menu a { margin-left: 0; padding: 5px 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Bakpia Djogja Asli</a>
+            <nav class="nav-menu">
+                <a href="index.html">Beranda</a>
+                <a href="tentang.html">Tentang</a>
+                <a href="katalog.html">Katalog Produk</a>
+                <a href="kontak.html" class="active">Kontak Kami</a>
+            </nav>
+        </div>
+    </header>
+
+    <section>
+        <h2 class="section-title">Hubungi Kami</h2>
+        <div class="contact-card">
+            <p>Punya pertanyaan seputar varian rasa, pengiriman luar kota, atau pemesanan partai besar (acara pernikahan/snack box)? Tim kami siap membantu Anda.</p>
+            
+            <div class="contact-info">
+                <p><strong>Alamat Dapur Utama:</strong> Jalan Pathok, Ngampilan, Yogyakarta</p>
+                <p><strong>Jam Operasional:</strong> Setiap Hari (07.00 - 21.00 WIB)</p>
+            </div>
+
+            <a href="https://api.whatsapp.com/send?phone=6281234567890&text=Halo%20Bakpia%20Djogja%20Asli,%20saya%20ingin%20tanya%20mengenai%20produk%20bakpia." class="btn-wa" target="_blank">Chat Customer Service</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Bakpia Djogja Asli. All Rights Reserved.</p>
+        <p style="font-size: 12px; margin-top: 5px;">Menerima pesanan partai besar & pengiriman ke luar kota.</p>
+    </footer>
+
+</body>
+</html>

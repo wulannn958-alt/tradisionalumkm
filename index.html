@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakpia Jogja Tradisional - Kelezatan Asli Yogyakarta</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        :root {
+            --primary: #8B4513;
+            --secondary: #F4A460;
+            --light: #FFF8DC;
+            --dark: #333;
+        }
+        body {
+            background-color: #fdfbf7;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary);
+            text-decoration: none;
+        }
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--dark);
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-menu a:hover, .nav-menu a.active {
+            color: var(--primary);
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://img.freepik.com/premium-photo/bakpia-bakpia-pathok-is-typical-yogyakarta-food-made-from-mixture-green-beans-sugar-flour_583400-4509.jpg?w=2000') no-repeat center center/cover;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+        }
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 20px;
+            max-width: 600px;
+        }
+        .btn {
+            background-color: var(--secondary);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background 0.3s;
+            display: inline-block;
+        }
+        .btn:hover {
+            background-color: var(--primary);
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .section-title {
+            font-size: 32px;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .highlight-box {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        footer {
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        @media (max-width: 768px) {
+            .nav-container { flex-direction: column; gap: 15px; }
+            .nav-menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+            .nav-menu a { margin-left: 0; padding: 5px 10px; }
+            .hero h1 { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Bakpia Djogja Asli</a>
+            <nav class="nav-menu">
+                <a href="index.html" class="active">Beranda</a>
+                <a href="tentang.html">Tentang</a>
+                <a href="katalog.html">Katalog Produk</a>
+                <a href="kontak.html">Kontak Kami</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero">
+        <h1>Kehangatan Jogja di Setiap Gigitan</h1>
+        <p>Dibuat dengan resep legendaris, bahan premium, dan dipanggang fresh setiap hari langsung dari dapurnya.</p>
+        <a href="katalog.html" class="btn">Lihat Menu & Pesan</a>
+    </div>
+
+    <section>
+        <h2 class="section-title">Selamat Datang di Bakpia Djogja Asli</h2>
+        <div class="highlight-box">
+            <p>Kami menghadirkan cita rasa tradisional Yogyakarta langsung ke tangan Anda. Setiap bulatan bakpia dibuat dengan penuh kehangatan, menggunakan resep warisan yang terus dijaga keasliannya.</p>
+            <br>
+            <a href="tentang.html" class="btn" style="padding: 10px 25px; font-size: 15px;">Pelajari Cerita Kami</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Bakpia Djogja Asli. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

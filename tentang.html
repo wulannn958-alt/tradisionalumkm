@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami - Bakpia Djogja Asli</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        :root {
+            --primary: #8B4513;
+            --secondary: #F4A460;
+            --dark: #333;
+        }
+        body {
+            background-color: #fdfbf7;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary);
+            text-decoration: none;
+        }
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--dark);
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-menu a:hover, .nav-menu a.active {
+            color: var(--primary);
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            color: var(--primary);
+            margin-bottom: 40px;
+        }
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        .about-text h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+        .about-img {
+            flex: 1;
+            min-width: 300px;
+            border-radius: 10px;
+            max-height: 400px;
+            object-fit: cover;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        footer {
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        @media (max-width: 768px) {
+            .nav-container { flex-direction: column; gap: 15px; }
+            .nav-menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+            .nav-menu a { margin-left: 0; padding: 5px 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Bakpia Djogja Asli</a>
+            <nav class="nav-menu">
+                <a href="index.html">Beranda</a>
+                <a href="tentang.html" class="active">Tentang</a>
+                <a href="katalog.html">Katalog Produk</a>
+                <a href="kontak.html">Kontak Kami</a>
+            </nav>
+        </div>
+    </header>
+
+    <section>
+        <h2 class="section-title">Cerita Kami</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Resep Warisan Turun-Temurun</h3>
+                <p>Berdiri sejak puluhan tahun lalu, kami berkomitmen untuk menjaga cita rasa otentik bakpia khas Yogyakarta. Menggunakan kacang hijau pilihan dan teknik pemanggangan tradisional, menghasilkan tekstur kulit yang krispi di luar namun sangat lembut di dalam.</p>
+                <br>
+                <p>Kami percaya bahwa bakpia bukan sekadar oleh-oleh, melainkan sebuah tradisi dan cerita manis yang layak dibagikan kepada keluarga tercinta.</p>
+            </div>
+            <img class="about-img" src="https://asset.kompas.com/crops/BZ6Z25Y0XcjtoHBInh10nGsMM2Q=/3x0:700x465/750x500/data/photo/2021/03/17/60514d8851d3e.jpeg" alt="Proses Pembuatan Bakpia">
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Bakpia Djogja Asli. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
